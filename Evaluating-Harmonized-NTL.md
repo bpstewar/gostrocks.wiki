@@ -5,11 +5,14 @@ The DMSP and VIIRS nighttime lights satellites are valuable datasets for assessi
 
 Herein we will demonstrate these effects through maps and calculations of sum of lights (SoL) at three thresholds - DN 7, 20, and 30.
 
+[Code to create sum of lights](https://github.com/bpstewar/gostrocks/blob/main/notebooks/ZON_DECAT_B_ZonalStatsNTLHarmonized.ipynb)
+[Sum of lights results for thresholds above](https://github.com/bpstewar/gostrocks/blob/main/data/RAW/gadm2_HoA_SoL.csv)
+
 # Maps
 ![Map of nighttime lights in 2013](https://github.com/bpstewar/gostrocks/blob/main/docs/NTL/ETH_NTL_CALDMSP_2013.png)
 ![Map of nighttime lights in 2014](https://github.com/bpstewar/gostrocks/blob/main/docs/NTL/ETH_NTL_SIMVIIRS_2014.png)
 
 # Chart
-[etc.]
+TBD - code to create 
 
 # Conclusion
